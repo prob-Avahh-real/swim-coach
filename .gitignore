@@ -1,0 +1,25 @@
+node_modules/
+www/js/app.js
+www/js/app.js.map
+www/index.html
+www/js/wearable-input.js
+android/
+.DS_Store
+# Publish hygiene & bloat exclusions
+.env
+.env.*
+!.env.example
+.npm-cache/
+.build/
+DerivedData/
+.gradle/
+android/app/build/
+android/.gradle/
+android/local.properties
+ios/App/Pods/
+__pycache__/
+.venv/
+coverage/
+*.apk
+*.aab
+*.ipa

@@ -1,0 +1,11 @@
+{
+  "appId": "com.skat.swimcoach",
+  "appName": "游泳教练",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
